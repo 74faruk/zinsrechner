@@ -1,0 +1,181 @@
+:root {
+  --bg: #f7f9fc;
+  --panel: #ffffff;
+  --panel-border: #e2e6ee;
+  --text: #101828;
+  --text-dim: #667085;
+  --accent: #1d4ed8;
+  --accent-light: #dbeafe;
+  --contributed: #93c5fd;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  padding: 2rem 1rem;
+}
+
+.app {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.app-header {
+  text-align: center;
+}
+
+.app-header h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.55rem;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--text-dim);
+  font-size: 0.88rem;
+}
+
+.form {
+  width: 100%;
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 16px;
+  padding: 1.2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  color: var(--text-dim);
+}
+
+.form input {
+  padding: 0.6rem 0.7rem;
+  border-radius: 10px;
+  border: 1px solid var(--panel-border);
+  font-size: 0.95rem;
+}
+
+.summary {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 16px;
+  padding: 1rem;
+}
+
+.summary-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+.summary-value {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.summary-label {
+  font-size: 0.72rem;
+  color: var(--text-dim);
+  text-align: center;
+}
+
+.card {
+  width: 100%;
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 16px;
+  padding: 1.2rem;
+}
+
+.card h2 {
+  margin: 0 0 1rem;
+  font-size: 0.95rem;
+  color: var(--text-dim);
+}
+
+.chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 160px;
+}
+
+.year-bar {
+  flex: 1;
+  display: flex;
+  flex-direction: column-reverse;
+  height: 100%;
+  border-radius: 3px 3px 0 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.year-bar .contributed-part {
+  background: var(--contributed);
+}
+
+.year-bar .interest-part {
+  background: var(--accent);
+}
+
+.chart-legend {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 0.75rem;
+  font-size: 0.75rem;
+  color: var(--text-dim);
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  margin-right: 0.3rem;
+}
+
+.app-footer {
+  text-align: center;
+}
+
+.note {
+  font-size: 0.72rem;
+  color: var(--text-dim);
+  margin: 0 0 0.4rem;
+}
+
+.app-footer a {
+  color: var(--text-dim);
+  text-decoration: none;
+  font-size: 0.8rem;
+}
+
+.app-footer a:hover {
+  color: var(--text);
+}

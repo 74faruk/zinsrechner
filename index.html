@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zinsrechner</title>
+<meta name="description" content="Sparrechner mit Zinseszins — Startkapital, Sparrate und Zinssatz eingeben.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📈</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>📈 Zinsrechner</h1>
+      <p class="subtitle">Wie wächst dein Erspartes mit Zinseszins?</p>
+    </header>
+
+    <section class="form">
+      <label>
+        Startkapital (€)
+        <input type="number" id="startInput" value="1000" min="0">
+      </label>
+      <label>
+        Monatliche Sparrate (€)
+        <input type="number" id="monthlyInput" value="100" min="0">
+      </label>
+      <label>
+        Zinssatz p.a. (%)
+        <input type="number" id="rateInput" value="4" min="0" step="0.1">
+      </label>
+      <label>
+        Laufzeit (Jahre)
+        <input type="number" id="yearsInput" value="20" min="1" max="60">
+      </label>
+    </section>
+
+    <section class="summary">
+      <div class="summary-stat">
+        <span class="summary-value" id="finalValue">–</span>
+        <span class="summary-label">Endkapital</span>
+      </div>
+      <div class="summary-stat">
+        <span class="summary-value" id="contributedValue">–</span>
+        <span class="summary-label">Eingezahlt</span>
+      </div>
+      <div class="summary-stat">
+        <span class="summary-value" id="interestValue">–</span>
+        <span class="summary-label">Zinsgewinn</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Verlauf über die Jahre</h2>
+      <div class="chart" id="chart"></div>
+    </section>
+
+    <footer class="app-footer">
+      <p class="note">Vereinfachte Modellrechnung, keine Finanzberatung. Reale Renditen schwanken.</p>
+      <a href="https://74faruk.github.io" target="_blank" rel="noopener">← Zurück zum Portfolio</a>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
